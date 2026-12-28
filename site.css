@@ -162,13 +162,12 @@ header .logo{font-weight:300;letter-spacing:.02em}
 @media(max-width:899px){.two:has(>.rates){display:flex;flex-direction:column}.two:has(>.rates){gap:0}.two:has(>.rates)>.notes{display:contents}.two>.rates{order:1;margin-top:30px}.two:has(>.rates) :is(.notes p:not(.about1),.acts,.sample){order:2}.two:has(>.rates) .sample{align-self:flex-start}}
 @media(max-width:760px){#v-services .rates .req{grid-column:1/-1;text-align:left}}
 /* covers are never cut where it matters: the head of the mannequin, the pages of the text works, the whole phone of Podarok */
-#works a[href$=ikea] img{object-position:50% 0}#works :is(a[href$=nivelle],a[href$=matin],a[href$=sillage]) img{aspect-ratio:3/4}
+#works a[href$=ikea] img{object-position:50% 16%}#works a[href$=jacquemus] img{object-position:19% 50%}#works :is(a[href$=nivelle],a[href$=matin],a[href$=sillage]) img{aspect-ratio:3/4}
 @media(min-width:761px){.every .big:has([href$=podarok]) figure{padding-bottom:66.667%!important}.every li:has([href$=cerise]) figure{height:0;padding-bottom:calc(133.333% + .6667*clamp(12px,1.8vw,26px))}.every li:has([href$=cerise]) img{position:absolute;inset:0;height:100%;aspect-ratio:auto}}
 /* featured: one, two, three, then a wide one with its neighbour */
 #more[hidden]{display:none}#more{margin-right:12px;color:inherit;font:inherit;cursor:pointer}#more:hover{color:var(--bg)}.nextwork i{display:block;margin-top:4px;font-style:normal;font-size:16px;color:var(--soft)}
-#works.feat a[href$=cerise] img{object-position:50% 78%}
-@media(min-width:761px){.feat .big figure{padding-bottom:66.667%!important}.feat li:has([href$=polene]) figure{height:0;padding-bottom:calc(133.333% + .6667*clamp(12px,1.8vw,26px))}.feat li:has([href$=polene]) img{position:absolute;inset:0;height:100%;aspect-ratio:auto}}
-@media(max-width:760px){#works.feat .half:has([href$=yudashkin]){grid-column:1/-1}#works.feat a[href$=yudashkin] img{aspect-ratio:3/2}#works.feat a[href$=cerise] img{aspect-ratio:4/5;object-position:50% 50%}#works.feat .big{grid-column:span 3}#works.feat .big figure{aspect-ratio:4/5}#more{margin-right:0}}
+@media(min-width:761px){.feat .big figure{padding-bottom:66.667%!important}.feat li:has([href$=cerise]) figure{height:0;padding-bottom:calc(133.333% + .6667*clamp(12px,1.8vw,26px))}.feat li:has([href$=cerise]) img{position:absolute;inset:0;height:100%;aspect-ratio:auto}}
+@media(max-width:760px){#more{margin-right:0}}
 /* Maison Cerise: large and small pictures in turn, never cut. The widths come from the proportions, so every row ends evenly */
 .story{--s:12px;display:block}.story>div,.story>div>div{display:flex;gap:var(--s)}.story>div+div{margin-top:var(--s)}.story>div>div{flex-direction:column}#v-work .story button{flex:none;max-width:none;width:100%}
 #v-work .story .r1>button{width:calc((100% - 3.6*var(--s))/2.5 + .8*var(--s))}.r1>div{width:calc((100% - 3.6*var(--s))/5)}
@@ -185,5 +184,4 @@ header .logo{font-weight:300;letter-spacing:.02em}
 #works a[href$=polene] img{object-position:50% 32%}
 /* ПОДАРОК: the gift stays visible next to the phone. Whole picture where there is room, a crop towards the gift on phones */
 #works a[href$=podarok] img{object-position:20% 50%}
-@media(max-width:560px){#works.feat a[href$=podarok] img{object-position:28% 50%}}
-@media(min-width:561px) and (max-width:760px){#works.feat .big{grid-column:span 4}#works.feat .big figure{aspect-ratio:3/2}#works.feat li:has([href$=polene]){grid-column:span 2}#works.feat li:has([href$=polene]) figure{height:0;padding-bottom:calc(133.333% + .6667*clamp(12px,1.8vw,26px))}#works.feat li:has([href$=polene]) img{position:absolute;inset:0;height:100%;aspect-ratio:auto}}
+@media(min-width:561px) and (max-width:760px){#works.feat li:not(.first,.half,.big){grid-column:span 2}#works.feat .big{grid-column:span 4}#works.feat .big figure{aspect-ratio:3/2}#works.feat li:has([href$=cerise]){grid-column:span 2}#works.feat li:has([href$=cerise]) figure{height:0;padding-bottom:calc(133.333% + .6667*clamp(12px,1.8vw,26px))}#works.feat li:has([href$=cerise]) img{position:absolute;inset:0;height:100%;aspect-ratio:auto}}

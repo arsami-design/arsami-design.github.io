@@ -4,9 +4,9 @@
 const LABEL={client:['Клиентский проект','Client Project'],solo:['Независимый авторский концепт','Independent Concept'],author:['Авторский проект','Personal Project'],visual:['Визуальный эксперимент','Visual Study'],redesign:['Концепция редизайна','Redesign Concept'],study:['Учебный проект','Course Project'],own:['Собственный проект','In-house Project']};
 const FREE=['Работа создана по собственной инициативе. Это не официальная рекламная кампания и не заказ бренда.','Created on my own initiative. This is not an official campaign and was not commissioned by the brand.'];
 /* the eight works shown first, in this order */
-const FEATURED=['cedric','yudashkin','cerise','sharrini','nocomment','balenciaga','podarok','polene'];
-/* what comes first when a filter is chosen (0 design, 1 photo); the rest follow in the usual order */
-const FIRST={0:['yudashkin','podarok'],1:['nocomment','cerise','collage']};
+const FEATURED=['cedric','yudashkin','sharrini','podarok','cerise','balenciaga','nocomment','polene'];
+/* what comes first when a filter is chosen (0 design, 1 photo, 2 video); the rest follow in the usual order */
+const FIRST={0:['yudashkin','podarok'],1:['nocomment','cerise','collage'],2:['cedric','sharrini','podarok']};
 const WORKS=[
 {id:'cedric',l:'solo',k:[2],t:["Cédric Grolet", "Cédric Grolet"],s:"The Dessert Heist",
  about:["Рекламный мини-фильм о ночном ограблении кондитерской.", "A short advertising film about a night heist in a pastry shop."],
@@ -15,7 +15,7 @@ const WORKS=[
  role:["Идея и сценарий, создание кадров и анимации, озвучка, монтаж.", "Concept and script, image creation and animation, voice-over, editing."],
  out:["Вертикальный ролик, 70 секунд.", "A vertical film, 70 seconds."],
  by:'ChatGPT, Claude, Kling (Higgsfield), ElevenLabs, CapCut',note:FREE,film:[1080,1920]},
-{id:'sharrini',half:1,l:'client',k:[2],t:["Sharríni Couture", "Sharríni Couture"],s:"Animated Video Invitation",
+{id:'sharrini',cover:'cover.jpg',half:1,l:'client',k:[2],t:["Sharríni Couture", "Sharríni Couture"],s:"Animated Video Invitation",
  about:["Видеоприглашение на показ.", "A video invitation to a fashion show."],
  task:["Создать видеоприглашение на показ, которое сообщает детали события и передаёт его атмосферу.", "Create a video invitation that gives the details of the show and conveys its atmosphere."],
  idea:["Приглашение построено как театральная сцена: занавес открывается, под люстрой появляются дата, время и имена участников, затем занавес закрывается.", "The invitation is staged as theatre: the curtain opens, the date, time and names appear under a chandelier, then the curtain closes."],
@@ -29,12 +29,12 @@ const WORKS=[
  role:["Дизайн и вёрстка закладки, визуализация в интерьере.", "Bookmark design and layout, visualisation in an interior."],
  out:["Макет двусторонней закладки и серия визуализаций.", "A two-sided bookmark design and a series of visualisations."],
  by:''},
-{id:'podarok',big:1,cover:'04.jpg',l:'client',k:[0],t:["ПОДАРОК", "PODAROK"],s:"Exhibition Visual Identity",
+{id:'podarok',big:1,cover:'04.jpg',l:'client',k:[0,2],film:[1080,1920],duo:1,t:["ПОДАРОК", "PODAROK"],s:"Exhibition Visual Identity",
  about:["Визуальное оформление предновогодней выставки «Подарок».", "Visual design for the pre-New Year exhibition “Podarok” (“The Gift”)."],
  task:["Разработать оформление предновогодней выставки на Николиной Горе.", "Design the visual materials for a pre-New Year exhibition in Nikolina Gora."],
  idea:["Подарок с красным бантом стал главным образом афиши и связал все материалы. Слова художников размещены на ёлочных шарах.", "A gift with a red bow became the central image of the poster and connects all the materials. The artists’ words are placed on tree ornaments."],
- role:["Концепция, дизайн афиши, закладки, ёлочных шаров и публикации для Instagram.", "Concept, design of the poster, bookmark, tree ornaments and Instagram post."],
- out:["Комплект материалов выставки в едином стиле.", "A set of exhibition materials in one style."],
+ role:["Концепция, дизайн афиши, закладки, ёлочных шаров и публикации для Instagram, видеоприглашение.", "Concept, design of the poster, bookmark, tree ornaments and Instagram post, video invitation."],
+ out:["Комплект материалов выставки в едином стиле и видео, 20 секунд.", "A set of exhibition materials in one style and a 20-second video."],
  by:'ChatGPT, Adobe Photoshop, Adobe Illustrator, CapCut'},
 {id:'cerise',cover:'05.jpg',l:'author',k:[1,0,3],t:['MAISON CERISE','MAISON CERISE'],s:'La Cerise',
  rows:[[['Тип проекта','Project type'],['Авторский проект','Personal Project']],
@@ -60,7 +60,7 @@ const WORKS=[
  role:["Концепция серии, композиция, работа с изображениями и типографикой.", "Series concept, composition, image work and typography."],
  out:["8 обложек для социальных сетей.", "8 covers for social media."],
  by:'',note:['Независимые авторские концепты. Созданы по собственной инициативе; это не официальные рекламные кампании и не заказы брендов.','Independent concepts, created on my own initiative. They are not official campaigns and were not commissioned by the brands.']},
-{id:'balenciaga',cover:'06.jpg',l:'solo',k:[1],t:["Balenciaga", "Balenciaga"],s:"AI Product Photography",
+{id:'balenciaga',cover:'03.jpg',l:'solo',k:[1],t:["Balenciaga", "Balenciaga"],s:"AI Product Photography",
  about:["Сумка в двух визуальных направлениях.", "One bag in two visual directions."],
  task:["Создать рекламные изображения сумки на основе исходных фотографий товара.", "Create advertising images of a bag from the original product photos."],
  idea:["Одна модель показана в двух средах: в светлом классическом интерьере и в гранж-пространстве с бетоном, мокрым полом и зелёным светом.", "The same bag appears in two settings: a light classical interior and a grunge space with concrete, wet floors and green light."],
@@ -74,7 +74,7 @@ const WORKS=[
  role:["Концепция, создание кадров и анимации, монтаж, эффекты и звук.", "Concept, image creation and animation, editing, effects and sound."],
  out:["Рекламный ролик, 22 секунды.", "An advertising film, 22 seconds."],
  by:'Midjourney, ChatGPT, Kling, CapCut, Adobe Illustrator',note:FREE,film:[1080,1920]},
-{id:'jacquemus',cover:'03.jpg',l:'solo',k:[1,0],t:["Jacquemus", "Jacquemus"],s:"Creative Product Campaign",
+{id:'jacquemus',cover:'cover.jpg',l:'solo',k:[1,0],t:["Jacquemus", "Jacquemus"],s:"Creative Product Campaign",
  about:["Серия рекламных баннеров для аксессуаров.", "A series of advertising banners for accessories."],
  task:["Создать рекламные баннеры для серёг и шапки, отталкиваясь от их формы.", "Create advertising banners for earrings and a hat, starting from their shape."],
  idea:["Серьги в форме клешней поданы как морепродукты: в консервной банке у моря и под серебряным колпаком. Шапка показана в тёплом свете среди снега.", "The claw-shaped earrings are served as seafood: in a tin by the sea and under a silver dome. The hat is shown in warm light with snow."],
@@ -102,7 +102,7 @@ const WORKS=[
  role:["Концепция, создание изображений, анимация, монтаж.", "Concept, image creation, animation, editing."],
  out:["Ролик, 17 секунд.", "A 17-second film."],
  by:'',film:[1080,1358]},
-{id:'exposure',cover:'04.jpg',l:'visual',k:[1,2],t:["Double Exposure", "Double Exposure"],s:"Experimental AI Photography",
+{id:'exposure',cover:'05.jpg',l:'visual',k:[1,2],t:["Double Exposure", "Double Exposure"],s:"Experimental AI Photography",
  about:["Серия изображений с двойной экспозицией: фигуры, цветы, пустыня.", "A series of double exposure images: figures, flowers, desert."],
  task:["Создать серию изображений с единым настроением для социальных сетей или сайта.", "Create a series of images with a single mood for social media or a website."],
  idea:["Тёмные силуэты совмещены с цветами, облаками и пустыней.", "Dark silhouettes are combined with flowers, clouds and desert."],
