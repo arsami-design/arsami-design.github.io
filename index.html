@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arsami</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&family=Unbounded:wght@200;300&display=swap">
+<link rel="stylesheet" href="site.css?v=1798488639"></head><body>
+<canvas id="object" aria-hidden="true"></canvas>
+<header><a class="logo" href="#/">ARSAMI</a>
+<div class="lang" role="group" aria-label="Language"><button value="en" lang="en">EN</button><button value="ru" lang="ru">RU</button></div><a class="go" href="#/project" data-t="start"></a><button class="open" data-l="menu" aria-haspopup="dialog"><i></i><i></i><i></i></button></header>
+<dialog id="menu" data-l="menu"><button class="shut" data-l="close"></button><nav><a href="#/" data-t="home"></a><a href="#/portfolio" data-t="portfolio"></a><a href="#/services" data-t="services"></a><a href="#about" data-t="about"></a><a href="#/project" data-t="start"></a><a href="#contact" data-t="contact"></a></nav><ul class="links"></ul></dialog>
+<dialog id="viewer"><button class="shut" data-l="close"></button><button class="prev" data-l="prev"></button><figure><img alt=""><figcaption></figcaption></figure><button class="next" data-l="next"></button></dialog>
+<main id="top">
+<section class="hero"><h1>ARSAMI</h1><div class="intro"><p id="intro"></p><a class="btn" href="#/portfolio" data-t="view"></a></div></section>
+<div id="show"></div>
+<section class="work" id="about"><h2 data-t="abouth"></h2><div id="aboutp"></div></section>
+<section class="services" id="doors"><ul id="prices"></ul></section>
+<section class="contact" id="contact"><h2 data-t="contact"></h2><ul class="links"></ul><a class="btn assist" href="https://t.me/arsami_assist_bot" target="_blank" rel="noopener" data-t="botname"></a><div class="sign"><b>ARSAMI DESIGN</b><svg viewBox="50 20 1590 425" role="img" aria-label="Paris" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="11"><path d="M478 56C440 92 392 130 325 172C236 236 128 332 64 430"/><path d="M430 98C375 122 298 120 281 138C270 154 322 179 378 184C470 190 536 142 556 92C567 58 520 58 470 82C445 94 420 99 392 108"/><path d="M626 140C580 138 524 165 517 186C520 199 572 180 620 142C598 165 584 186 598 194C616 200 646 191 668 190C700 165 730 134 762 126C775 141 800 156 840 157C880 157 915 146 952 129C914 150 894 173 908 182C934 190 986 160 1030 145C1060 133 1085 122 1098 118C1070 135 1054 146 1070 158C1100 172 1084 190 1010 190"/><path d="M1010 190C1080 188 1150 176 1250 164C1380 149 1500 134 1632 138" stroke-width="9"/></g><g stroke-width="17"><path d="M424 100C394 124 362 148 322 174"/><path d="M618 144C600 162 588 180 594 191"/><path d="M670 189C698 166 726 142 756 129"/><path d="M1072 160C1096 172 1082 187 1022 189"/></g><circle cx="1050" cy="37" r="11" fill="currentColor" stroke="none"/></svg></div></section>
+</main>
+<div class="view" id="v-portfolio" hidden><h2 tabindex="-1" data-t="portfolio"></h2><p data-t="workp"></p><div id="kinds" role="group" data-l="portfolio"></div><ul id="works"></ul><button class="btn" id="more"></button> <a class="btn" href="#/project" data-t="start"></a></div>
+<div class="view" id="v-work" hidden></div>
+<div class="view" id="v-services" hidden><h2 tabindex="-1"></h2><p></p><div id="list"></div><section id="terms"></section><section id="final" class="rise"></section></div>
+<div class="view" id="v-project" hidden><h2 tabindex="-1" data-t="contacth"></h2><p data-t="contactp"></p>
+<form id="ask" novalidate><div id="picks" role="group" data-l="fwhat"></div>
+<label><span data-t="fidea"></span><textarea name="idea" rows="2" data-p="fideap" aria-describedby="askerr" required></textarea></label><p id="askerr" role="alert"></p>
+<label><span data-t="fwhen"></span><input name="when" data-p="fwhenp"></label>
+<div class="send"><button class="btn main" value="tg" data-t="sendtg"></button><button class="btn" value="mail" data-t="sendmail"></button></div><p id="askok" role="status"></p></form></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script><script src="works.js?v=1798488639"></script><script src="prices.js?v=1798488639"></script><script src="site.js?v=1798488639"></script><script src="film.js?v=1798488639"></script><script src="cursor.js?v=1798488639"></script><script type="module" src="object.js?v=1798488639"></script></body></html>
