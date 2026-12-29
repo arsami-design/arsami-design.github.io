@@ -106,7 +106,7 @@ let pack='';
 function picks(only){const on=only?[]:$$('#picks input').map(e=>e.checked);if(only)only.forEach(i=>on[i]=true);
  $('#picks').innerHTML=[...PRICES.list.map(s=>L(s.name)+(s.packs&&pack?': '+pack:'')),T[lang].funsure].map((s,i)=>`<label><input type="checkbox"${on[i]?' checked':''}><span>${s}</span></label>`).join('')}
 function words(){const t=T[lang];document.documentElement.lang=lang;$$('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);$$('[data-p]').forEach(e=>e.placeholder=t[e.dataset.p]);$$('[data-l]').forEach(e=>e.setAttribute('aria-label',t[e.dataset.l]));
- $('#intro').textContent=INTRO[lang];$('#aboutp').innerHTML=ABOUT[lang].map(p=>`<p>${p}</p>`).join('');$('#show').innerHTML=STEPS[lang].map(w=>`<section class="step"><b>${w[0]}</b><p>${w[1]}</p></section>`).join('');
+ $('#intro').textContent=INTRO[lang];$('#aboutp').innerHTML=ABOUT[lang].map(p=>`<p>${p}</p>`).join('');$('#show').innerHTML=STEPS[lang].map(w=>`<section class="step"><div class="track"><div class="hold"><b>${w[0]}</b><p>${w[1]}</p></div></div></section>`).join('');
  $('#prices').innerHTML=[['#/portfolio',t.portfolio],['#/services',t.services],['#/project',t.start]].map(d=>`<li><a class="door" href="${d[0]}"><b>${d[1]}</b><i aria-hidden="true"></i></a></li>`).join('');
  services();works();if(document.body.dataset.view==='work')work(document.body.dataset.id);
  picks();$('#askerr').textContent=$('#askok').textContent='';

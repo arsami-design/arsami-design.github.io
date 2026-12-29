@@ -185,3 +185,8 @@ header .logo{font-weight:300;letter-spacing:.02em}
 /* ПОДАРОК: the gift stays visible next to the phone. Whole picture where there is room, a crop towards the gift on phones */
 #works a[href$=podarok] img{object-position:20% 50%}
 @media(min-width:561px) and (max-width:760px){#works.feat li:not(.first,.half,.big){grid-column:span 2}#works.feat .big{grid-column:span 4}#works.feat .big figure{aspect-ratio:3/2}#works.feat li:has([href$=cerise]){grid-column:span 2}#works.feat li:has([href$=cerise]) figure{height:0;padding-bottom:calc(133.333% + .6667*clamp(12px,1.8vw,26px))}#works.feat li:has([href$=cerise]) img{position:absolute;inset:0;height:100%;aspect-ratio:auto}}
+
+/* the words of the services: on a phone they stand still while the page moves under them. The browser holds them (sticky), not the script, so they never shake */
+.track,.hold{display:contents}
+@media(max-width:759.98px){.gl .step{position:relative}.gl .track{display:block;position:absolute;left:0;right:0;top:-61vh;top:-61svh;height:220vh;height:220svh;padding:0 var(--g);pointer-events:none}.gl .step:last-child .track{height:160vh;height:160svh}
+.gl .hold{display:flex;flex-direction:column;justify-content:flex-end;position:sticky;top:0;height:100vh;height:100svh;padding-bottom:13vh;padding-bottom:13svh}}
